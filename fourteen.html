@@ -1,17 +1,107 @@
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        div{background-color:navy;
-        opacity:0.3;
-    }
-    </style>
+    <title>University Admission Portal</title>
 </head>
+
 <body>
-    <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a>
-    <div>Hello</div>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>University Admission Information Portal</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#about">About University</a> |
+        <a href="#courses">Courses Offered</a> |
+        <a href="#faculty">Faculty</a> |
+        <a href="#facilities">Campus Facilities</a> |
+        <a href="#contact">Contact Us</a> |
+        <a href="#admission">Admission Form</a>
+    </nav>
+
+    <hr>
+
+    <section id="about">
+        <h2>About University</h2>
+        <p>
+            Chitkara University is a leading university providing quality
+            education and modern facilities to students.
+        </p>
+    </section>
+
+    <section id="courses">
+        <h2>Courses Offered</h2>
+        <ul>
+            <li>Bachelor of Computer Applications (BCA)</li>
+            <li>Bachelor of Business Administration (BBA)</li>
+            <li>Bachelor of Technology (B.Tech)</li>
+            <li>Master of Computer Applications (MCA)</li>
+        </ul>
+    </section>
+
+    <section id="faculty">
+        <h2>Faculty</h2>
+        <p>Our university has experienced and qualified faculty members.</p>
+    </section>
+
+    <section id="facilities">
+        <h2>Campus Facilities</h2>
+        <ul>
+            <li>Computer Labs</li>
+            <li>Library</li>
+            <li>Sports Ground</li>
+            <li>Hostel</li>
+            <li>Cafeteria</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: chitkaruniversity@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: University Campus, India</p>
+    </section>
+
+    <section id="admission">
+        <h2>Online Admission Form</h2>
+
+        <form>
+            <label>Student Name:</label>
+            <input type="text" name="name">
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email">
+            <br><br>
+
+            <label>Phone:</label>
+            <input type="tel" name="phone">
+            <br><br>
+
+            <label>Select Course:</label>
+            <select name="course">
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Tech</option>
+                <option>MCA</option>
+            </select>
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
 </body>
 </html>
+```
